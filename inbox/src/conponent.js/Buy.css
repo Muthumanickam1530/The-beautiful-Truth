@@ -1,0 +1,52 @@
+.para-one {
+    font-size: 25px;
+    font-weight: 700;
+    text-align: center;
+    padding-bottom: 20px;
+}
+
+
+.card-image {
+    margin-top: 8px;
+    margin-left: 35px;
+    width: 200px;
+    height: 158px;
+    border-radius: 15px;
+}
+
+.card-name {
+    font-size: 16px;
+    margin-left: 20px;
+}
+
+
+.card-price {
+    font-weight: 500;
+    padding-top: 5px;
+    color: red !important;
+}
+
+span {
+    padding-left: 5px;
+    text-decoration: line-through !important;
+    color: gray !important;
+}
+
+.card-button {
+    color: white;
+    background-color: rgb(12, 0, 6);
+    width: 150px;
+    height: 45px;
+    border-radius: 4px;
+    margin-left: 45px;
+    border: none;
+    font-weight: 600;
+    transition: (3.05);
+    margin-top: 2px;
+    margin-bottom: 10px;
+}
+
+.card-button:hover {
+    color: gray;
+
+}

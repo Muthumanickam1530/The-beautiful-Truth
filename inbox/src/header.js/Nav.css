@@ -1,0 +1,61 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+.upper {
+
+    text-align: center;
+    color: rgb(223, 127, 38);
+    font-size: 16px;
+    font-style: bold;
+    font-weight: 600;
+    font-family: a;
+}
+
+
+.navbar {
+    height: 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 40px;
+}
+
+
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links li a {
+    text-decoration: none;
+    color: rgb(15, 4, 4);
+    font-size: 16px;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.nav-links li a:hover {
+    color: #df7d2d;
+}
+
+.the-beauty {
+    padding-right: 200px;
+    font-family: a;
+    font-weight: 500;
+}
+
+.logoo a {
+    color: black;
+    padding: 10px;
+
+}
+
+.book:hover {
+    color: #df7d2d;
+}
